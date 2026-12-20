@@ -1,0 +1,37 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build/
+/third_party/
+/.sconsign.dblite
+*.o
+/addons/t6_runtime/bin/*.a
+
+# Copies Godot makes while the editor has the DLL open
+/addons/t6_runtime/bin/~*
+
+# Not published: files taken from or based on other games, and what they are turned into
+/assets/
+/sunset/cast/
+/sunset/audio/
+/sunset/attachment_data.gd*
+/gsc/original/
+/gsc/sunset/
+*.glb
+*.res
+*.import
+*.jpg
+/sunset/**/*.png
+!/sunset/rmw_emblem.png
+
+# Build output, packages and secrets
+/addons/t6_runtime/bin/
+*.dll
+*.exe
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+lobby.txt

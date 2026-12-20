@@ -1,0 +1,3 @@
+# The GitHub page with the releases, as owner/name. It has to be public.
+repo=
+version=1.0.0

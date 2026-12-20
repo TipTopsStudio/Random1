@@ -1,0 +1,27 @@
+RMW (REBORN MODERN WARFARE) - HOW TO PLAY ONLINE
+
+1. Extract this entire folder somewhere on your PC (do not run from inside the zip).
+2. Double-click CodMashUp.exe.
+3. Set your callsign/name in Barracks (optional), customize your classes in Create a Class, then click FIND GAME and pick a game mode.
+4. You will automatically connect to the live lobby from anywhere in the world (no VPN, port forwarding, or setup needed).
+5. PLAYERS tab: the match starts once at least 6 players are in the lobby (up to 12 players per lobby).
+6. WITH BOTS tab: bots fill the empty spots after 25 seconds and the match starts 10 seconds later. Anyone who joins, even during the match, replaces a bot.
+
+Note: Make sure lobby.txt stays in the same folder as CodMashUp.exe.
+RANKS AND UNLOCKS
+Find Game matches, with or without bots, give player XP and weapon XP. Custom games do not.
+Player levels go up to 80 and unlock weapons, perks and equipment. Create a Class shows the level each one needs. After finishing level 80, open Barracks, then RANK, to prestige (10 times). A prestige locks everything again and resets weapon levels, but you keep your camos and Pro perks.
+Weapon levels unlock attachments. Headshots, one-shot kills and medals unlock camos. Each perk has a challenge for its Pro version. Create a Class shows the progress of all of them.
+Bullets go through house walls, doors, fences, trucks and people. Snipers and light machine guns get through the most, FMJ helps, and nothing gets through the ground. Two kills with one bullet give the Collateral medal.
+
+INFECTED
+18 players, 10 minutes. Everybody starts as a survivor with the same class, one of 15. After 15 seconds one random player is infected. The first infected keeps the gun class until their first kill and then has only the knife. All other infected are fast and only have a knife. Every survivor who dies joins them. Survivors win if one of them is left when the time runs out.
+
+CUSTOM GAMES
+Everything is unlocked and every perk is Pro. Custom games have their own ten classes, opened from the custom lobby. Nothing you do there counts toward levels, camos, Pro perks or stats.
+
+CLASSES AND PRESTIGE
+Below level 4 you play with four basic classes: assault, SMG, LMG and sniper. Level 4 opens Create a Class with 5 slots.
+Every prestige takes you back to level 1 and the basic classes, and gives you an unlock token. In Create a Class, press a locked weapon, perk, piece of equipment or attachment twice to spend it. That item stays unlocked forever. The first five prestiges also add a class slot each, up to 10.
+
+After a Find Game match everybody stays in the same lobby and the next match starts 45 seconds later. Skip a killcam with Space, F or the left mouse button to respawn at once. A weapon you have not unlocked yet gets no XP and no camo progress.

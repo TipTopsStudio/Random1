@@ -1,0 +1,222 @@
+<Window x:Class="Rmw.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        xmlns:me="clr-namespace:Rmw"
+        Title="RMW Launcher" Width="1200" Height="700" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" WindowStyle="None"
+        Background="#0D0D10" Foreground="#F6F7F3" FontFamily="{StaticResource Body}" FontSize="15" UseLayoutRounding="True" SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Ideal" TextOptions.TextRenderingMode="Grayscale" Icon="Assets/icon.ico">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="48" GlassFrameThickness="0,0,0,1" CornerRadius="0" ResizeBorderThickness="0" UseAeroCaptionButtons="False"/>
+    </shell:WindowChrome.WindowChrome>
+    <Grid x:Name="Stage" ClipToBounds="True">
+        <!-- Background -->
+        <Image x:Name="Back" Source="Assets/back.jpg" Stretch="UniformToFill" RenderTransformOrigin="0.5,0.5" RenderOptions.BitmapScalingMode="HighQuality">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform x:Name="BackScale" ScaleX="1.08" ScaleY="1.08"/>
+                    <TranslateTransform x:Name="BackMove"/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Rectangle Fill="#330B0A10"/>
+        <Rectangle>
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop Color="#F20B0B0E" Offset="0"/><GradientStop Color="#B80C0B0E" Offset="0.36"/><GradientStop Color="#1A0C0B0E" Offset="0.72"/><GradientStop Color="#660C0B0E" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle>
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                    <GradientStop Color="#A60B0B0E" Offset="0"/><GradientStop Color="#000B0B0E" Offset="0.22"/><GradientStop Color="#000B0B0E" Offset="0.55"/><GradientStop Color="#F00B0B0E" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+        <me:Embers x:Name="Sparks" IsHitTestVisible="False"/>
+
+        <!-- Title bar -->
+        <Grid Height="48" VerticalAlignment="Top" Margin="26,0,0,0" Panel.ZIndex="5">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Image Source="Assets/emblem.png" Width="22" Height="22" RenderOptions.BitmapScalingMode="HighQuality"/>
+                <TextBlock Text="RMW" FontFamily="{StaticResource Head}" FontSize="17" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                <TextBlock Text="LAUNCHER" FontSize="12" Margin="8,2,0,0" Foreground="{StaticResource Muted}" VerticalAlignment="Center"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0" VerticalAlignment="Center">
+                    <Ellipse x:Name="Dot" Width="8" Height="8" Fill="#8A8A86" Margin="0,1,8,0"/>
+                    <TextBlock x:Name="ServerText" Text="CONNECTING" FontSize="12.5" Foreground="{StaticResource Muted}"/>
+                </StackPanel>
+                <Button x:Name="Gear" Style="{StaticResource Caption}" Click="OpenSettings" ToolTip="Settings" AutomationProperties.Name="Settings">
+                    <Path Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.4" Width="15" Height="13" Stretch="None" Data="M0,2.5 H15 M0,10.5 H15 M5,0.5 V4.5 M10,8.5 V12.5"/>
+                </Button>
+                <Button Style="{StaticResource Caption}" Click="Minimize" AutomationProperties.Name="Minimize">
+                    <Path Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.3" Data="M0,6.5 H12" Width="12" Height="13"/>
+                </Button>
+                <Button Style="{StaticResource Caption}" Tag="close" Click="Quit" AutomationProperties.Name="Close">
+                    <Path Stroke="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}" StrokeThickness="1.3" Data="M0.5,0.5 L11.5,11.5 M11.5,0.5 L0.5,11.5" Width="12" Height="12"/>
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- Wordmark -->
+        <StackPanel x:Name="Mark" Margin="64,96,0,0" HorizontalAlignment="Left" VerticalAlignment="Top">
+            <StackPanel Orientation="Horizontal" Margin="4,0,0,0">
+                <Path Fill="{StaticResource Gold}" Data="M4,0 H9 L5,12 H0 Z M13,0 H18 L14,12 H9 Z M22,0 H27 L23,12 H18 Z" VerticalAlignment="Center"/>
+                <TextBlock Text="REBORN MODERN WARFARE" Foreground="{StaticResource Gold}" FontSize="15" Margin="12,0,0,0" FontFamily="{StaticResource Semi}"/>
+            </StackPanel>
+            <TextBlock Text="RMW" FontFamily="{StaticResource Head}" FontSize="128" Margin="0,10,0,0" LineHeight="124" LineStackingStrategy="BlockLineHeight">
+                <TextBlock.Foreground>
+                    <LinearGradientBrush StartPoint="0,0.2" EndPoint="0,1"><GradientStop Color="#FFFFFF" Offset="0"/><GradientStop Color="#E9D9B4" Offset="1"/></LinearGradientBrush>
+                </TextBlock.Foreground>
+            </TextBlock>
+        </StackPanel>
+
+        <!-- Signed in -->
+        <Grid x:Name="Home" Visibility="Collapsed">
+            <StackPanel x:Name="HomeLeft" Margin="68,298,0,0" Width="440" HorizontalAlignment="Left" VerticalAlignment="Top">
+                <TextBlock x:Name="Hello" FontSize="26" FontFamily="{StaticResource Semi}" Text="Welcome back"/>
+                <TextBlock x:Name="SyncText" FontSize="13.5" Foreground="{StaticResource Muted}" Margin="0,4,0,0" TextWrapping="Wrap"/>
+                <Grid x:Name="Numbers" Margin="0,22,0,0" Width="430" HorizontalAlignment="Left">
+                    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                    <StackPanel><TextBlock x:Name="LevelText" Style="{StaticResource Number}"/><TextBlock x:Name="LevelLabel" Text="LEVEL" Style="{StaticResource Label}"/></StackPanel>
+                    <StackPanel Grid.Column="1"><TextBlock x:Name="KillsText" Style="{StaticResource Number}"/><TextBlock Text="KILLS" Style="{StaticResource Label}"/></StackPanel>
+                    <StackPanel Grid.Column="2"><TextBlock x:Name="RatioText" Style="{StaticResource Number}"/><TextBlock Text="K/D" Style="{StaticResource Label}"/></StackPanel>
+                    <StackPanel Grid.Column="3"><TextBlock x:Name="WinsText" Style="{StaticResource Number}"/><TextBlock Text="WINS" Style="{StaticResource Label}"/></StackPanel>
+                </Grid>
+            </StackPanel>
+            <Border x:Name="News" Style="{StaticResource Panel}" Width="372" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,112,64,0" MaxHeight="382">
+                <DockPanel>
+                    <Grid DockPanel.Dock="Top" Margin="0,0,0,12">
+                        <TextBlock Text="WHAT'S NEW" FontFamily="{StaticResource Semi}" FontSize="16" Foreground="{StaticResource Gold}"/>
+                        <TextBlock x:Name="NewsDate" HorizontalAlignment="Right" FontSize="12.5" Foreground="{StaticResource Muted}" VerticalAlignment="Center"/>
+                    </Grid>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False">
+                        <ItemsControl x:Name="Notes" Margin="0,0,10,0" Focusable="False">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <DockPanel Margin="0,0,0,11">
+                                        <Path Fill="{StaticResource Gold}" Data="M2,0 H6 L4,8 H0 Z" Margin="0,6,12,0" VerticalAlignment="Top"/>
+                                        <TextBlock Text="{Binding Mode=OneWay}" TextWrapping="Wrap" FontSize="14.5" LineHeight="20" Foreground="#ECEBE5"/>
+                                    </DockPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </DockPanel>
+            </Border>
+
+            <!-- Bottom bar -->
+            <Grid x:Name="Bar" VerticalAlignment="Bottom" Margin="68,0,64,52">
+                <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <StackPanel VerticalAlignment="Center" Margin="0,0,44,0">
+                    <Grid>
+                        <TextBlock x:Name="StatusText" FontFamily="{StaticResource Semi}" FontSize="17" Text="CHECKING FOR UPDATES"/>
+                        <TextBlock x:Name="PercentText" FontFamily="{StaticResource Semi}" FontSize="17" HorizontalAlignment="Right" Foreground="{StaticResource Gold}"/>
+                    </Grid>
+                    <Border x:Name="Track" Height="5" CornerRadius="2.5" Background="#33FFFFFF" Margin="0,9,0,0" ClipToBounds="True">
+                        <Border x:Name="Fill" HorizontalAlignment="Left" Width="0" CornerRadius="2.5" Background="{StaticResource GoldFade}" ClipToBounds="True">
+                            <Rectangle x:Name="Sheen" Width="140" HorizontalAlignment="Left">
+                                <Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Color="#00FFFFFF" Offset="0"/><GradientStop Color="#B3FFFFFF" Offset="0.5"/><GradientStop Color="#00FFFFFF" Offset="1"/></LinearGradientBrush></Rectangle.Fill>
+                                <Rectangle.RenderTransform><TranslateTransform x:Name="SheenMove" X="-140"/></Rectangle.RenderTransform>
+                            </Rectangle>
+                        </Border>
+                    </Border>
+                    <TextBlock x:Name="DetailText" FontSize="13.5" Foreground="{StaticResource Muted}" Margin="0,9,0,0" Text=" " TextTrimming="CharacterEllipsis"/>
+                </StackPanel>
+                <Button x:Name="Go" Grid.Column="1" Style="{StaticResource Big}" Width="264" Height="72" Content="CHECKING" IsEnabled="False" Click="Act"/>
+            </Grid>
+        </Grid>
+
+        <!-- Signed out -->
+        <Grid x:Name="Auth" Visibility="Collapsed">
+            <TextBlock Margin="68,300,0,0" Width="380" HorizontalAlignment="Left" VerticalAlignment="Top" TextWrapping="Wrap" FontSize="17" LineHeight="26" Foreground="#DDDCD6"
+                       Text="Your levels, classes, camos and stats stay with your account, on every PC you play on."/>
+            <Border x:Name="Card" Style="{StaticResource Panel}" Width="404" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,34,84,0" Padding="34,30,34,30">
+                <StackPanel>
+                    <Grid x:Name="Tabs" Margin="0,0,0,24">
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Button x:Name="TabIn" Style="{StaticResource Tab}" Content="SIGN IN" Click="ShowSignIn"/>
+                        <Button x:Name="TabUp" Grid.Column="1" Style="{StaticResource Tab}" Content="CREATE ACCOUNT" Click="ShowSignUp"/>
+                        <Rectangle Grid.ColumnSpan="2" Height="1" Fill="#33FFFFFF" VerticalAlignment="Bottom"/>
+                        <Rectangle x:Name="TabLine" Height="2" Width="168" Fill="{StaticResource Gold}" VerticalAlignment="Bottom" HorizontalAlignment="Left"><Rectangle.RenderTransform><TranslateTransform x:Name="TabMove"/></Rectangle.RenderTransform></Rectangle>
+                    </Grid>
+                    <TextBlock x:Name="CardTitle" FontFamily="{StaticResource Semi}" FontSize="22" Margin="0,0,0,6" Visibility="Collapsed"/>
+                    <TextBlock x:Name="CardText" FontSize="14" LineHeight="20" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,0,0,18" Visibility="Collapsed"/>
+                    <StackPanel x:Name="Form">
+                        <TextBlock Text="PLAYER NAME" Style="{StaticResource FieldName}"/>
+                        <TextBox x:Name="NameBox" Style="{StaticResource Field}" MaxLength="16" AutomationProperties.Name="Player name" KeyDown="FormKey"/>
+                        <StackPanel x:Name="CodeRow" Visibility="Collapsed">
+                            <TextBlock Text="RECOVERY CODE" Style="{StaticResource FieldName}"/>
+                            <TextBox x:Name="CodeBox" Style="{StaticResource Field}" MaxLength="24" CharacterCasing="Upper" AutomationProperties.Name="Recovery code" KeyDown="FormKey"/>
+                        </StackPanel>
+                        <TextBlock x:Name="PassLabel" Text="PASSWORD" Style="{StaticResource FieldName}"/>
+                        <PasswordBox x:Name="PassBox" Style="{StaticResource Secret}" MaxLength="128" AutomationProperties.Name="Password" KeyDown="FormKey"/>
+                        <StackPanel x:Name="AgainRow" Visibility="Collapsed">
+                            <TextBlock Text="PASSWORD AGAIN" Style="{StaticResource FieldName}"/>
+                            <PasswordBox x:Name="AgainBox" Style="{StaticResource Secret}" MaxLength="128" AutomationProperties.Name="Password again" KeyDown="FormKey"/>
+                        </StackPanel>
+                    </StackPanel>
+                    <StackPanel x:Name="CodeView" Visibility="Collapsed">
+                        <Border Background="#24FFC361" BorderBrush="#66FFC361" BorderThickness="1" CornerRadius="4" Padding="0,16">
+                            <TextBlock x:Name="NewCode" HorizontalAlignment="Center" FontFamily="Consolas" FontSize="24" Foreground="#FFE3AE"/>
+                        </Border>
+                        <Button x:Name="CopyCode" Style="{StaticResource Quiet}" Content="COPY CODE" Margin="0,10,0,0" Click="CopyTheCode"/>
+                    </StackPanel>
+                    <TextBlock x:Name="FormError" Foreground="#FF9B87" FontSize="14" TextWrapping="Wrap" MinHeight="20" Margin="0,2,0,12"><TextBlock.RenderTransform><TranslateTransform x:Name="ErrorMove"/></TextBlock.RenderTransform></TextBlock>
+                    <Button x:Name="Submit" Style="{StaticResource Big}" Height="54" FontSize="21" Content="SIGN IN" Click="Send"/>
+                    <Button x:Name="Other" Style="{StaticResource Link}" Content="Forgot your password?" Margin="0,16,0,0" HorizontalAlignment="Center" Click="OtherClick"/>
+                    <Button x:Name="Guest" Style="{StaticResource Link}" Content="Play without an account for now" Margin="0,8,0,0" HorizontalAlignment="Center" Click="PlayAsGuest" Visibility="Collapsed"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Settings and questions -->
+        <Grid x:Name="Cover" Visibility="Collapsed">
+            <Rectangle Fill="#B80B0B0E" MouseLeftButtonDown="CloseCover"/>
+            <Border x:Name="SettingsBox" Style="{StaticResource Panel}" Background="#F5151519" Width="540" HorizontalAlignment="Center" VerticalAlignment="Center" Padding="36,30">
+                <StackPanel>
+                    <Grid Margin="0,0,0,20">
+                        <TextBlock Text="SETTINGS" FontFamily="{StaticResource Semi}" FontSize="24"/>
+                        <TextBlock x:Name="Versions" HorizontalAlignment="Right" VerticalAlignment="Center" FontSize="12.5" Foreground="{StaticResource Muted}"/>
+                    </Grid>
+                    <TextBlock Text="GAME FOLDER" Style="{StaticResource FieldName}"/>
+                    <TextBlock x:Name="FolderText" TextTrimming="CharacterEllipsis" FontSize="14.5"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button x:Name="OpenFolder" Style="{StaticResource Quiet}" Content="OPEN FOLDER" Click="ShowFolder"/>
+                        <Button x:Name="ChangeFolder" Style="{StaticResource Quiet}" Content="CHANGE" Margin="10,0,0,0" Click="PickFolder"/>
+                        <Button x:Name="RepairButton" Style="{StaticResource Quiet}" Content="CHECK AND REPAIR GAME" Margin="10,0,0,0" Click="Repair"/>
+                    </StackPanel>
+                    <Rectangle Height="1" Fill="#26FFFFFF" Margin="0,24,0,20"/>
+                    <Grid x:Name="AccountRow">
+                        <StackPanel>
+                            <TextBlock Text="ACCOUNT" Style="{StaticResource FieldName}" Margin="0,0,0,4"/>
+                            <TextBlock x:Name="AccountText" FontSize="19" FontFamily="{StaticResource Semi}"/>
+                        </StackPanel>
+                        <Button x:Name="SignOutButton" Style="{StaticResource Quiet}" Content="SIGN OUT" HorizontalAlignment="Right" VerticalAlignment="Center" Click="SignOut"/>
+                    </Grid>
+                    <Button Style="{StaticResource Big}" Height="50" FontSize="19" Content="DONE" Margin="0,28,0,0" Click="CloseCover"/>
+                </StackPanel>
+            </Border>
+            <Border x:Name="ChoiceBox" Style="{StaticResource Panel}" Background="#F5151519" Width="640" HorizontalAlignment="Center" VerticalAlignment="Center" Padding="36,30">
+                <StackPanel>
+                    <TextBlock Text="WHICH PROGRESS DO YOU WANT TO KEEP?" FontFamily="{StaticResource Semi}" FontSize="24"/>
+                    <TextBlock Text="This PC and your account have different progress. The one you don't pick is kept as a backup on this PC." TextWrapping="Wrap" FontSize="14.5" LineHeight="21" Foreground="{StaticResource Muted}" Margin="0,8,0,22"/>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="16"/><ColumnDefinition/></Grid.ColumnDefinitions>
+                        <Button x:Name="KeepHere" Style="{StaticResource Choice}" Click="KeepThisPc"/>
+                        <Button x:Name="KeepAccount" Grid.Column="2" Style="{StaticResource Choice}" Click="KeepTheAccount"/>
+                    </Grid>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- Messages -->
+        <Border x:Name="Toast" Style="{StaticResource Panel}" Background="#F51B1B20" BorderBrush="#66FFC361" Padding="20,13" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,60,0,0" MaxWidth="620" Opacity="0" IsHitTestVisible="False">
+            <Border.RenderTransform><TranslateTransform x:Name="ToastMove" Y="-16"/></Border.RenderTransform>
+            <TextBlock x:Name="ToastText" TextWrapping="Wrap" FontSize="14.5"/>
+        </Border>
+        <Border BorderBrush="#24FFFFFF" BorderThickness="1" IsHitTestVisible="False"/>
+    </Grid>
+</Window>

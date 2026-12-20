@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://k4jwh0lmgyrb"]
+
+[ext_resource type="Script" path="res://sunset/tour.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://fej3utpmcoar" path="res://sunset/nuketown_world.glb" id="2"]
+[ext_resource type="PackedScene" uid="uid://r55xd5p761ep" path="res://sunset/nuketown_props.glb" id="3"]
+[ext_resource type="Shader" uid="uid://gnd7v2jd50t2" path="res://sunset/clouds.gdshader" id="4"]
+
+[sub_resource type="ShaderMaterial" id="Clouds"]
+shader = ExtResource("4")
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("Clouds")
+radiance_size = 4
+
+[sub_resource type="Environment" id="Desert"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 2
+ambient_light_color = Color(0.69, 0.81, 1, 1)
+ambient_light_sky_contribution = 0.0
+ambient_light_energy = 0.85
+tonemap_mode = 3
+tonemap_exposure = 0.64
+ssr_enabled = true
+ssr_max_steps = 112
+ssao_enabled = true
+ssao_radius = 1.55
+ssao_intensity = 3.3
+ssao_power = 1.7
+ssao_light_affect = 0.45
+ssil_enabled = true
+ssil_radius = 3.0
+glow_enabled = true
+glow_intensity = 0.32
+glow_bloom = 0.04
+fog_enabled = true
+fog_light_color = Color(1, 0.84, 0.72, 1)
+fog_sun_scatter = 0.5
+fog_density = 0.0024
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.003
+volumetric_fog_length = 75.0
+volumetric_fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_contrast = 1.14
+adjustment_saturation = 1.12
+
+[node name="LastLight" type="Node3D" unique_id=386993250]
+script = ExtResource("1")
+
+[node name="Skyline" type="WorldEnvironment" parent="." unique_id=1736791675]
+environment = SubResource("Desert")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=86151958]
+transform = Transform3D(-0.48480955, 0.18184367, -0.8555072, 0, 0.9781476, 0.2079117, 0.8746197, 0.10079758, -0.4742153, 0, 0, 0)
+light_color = Color(1, 0.72, 0.43, 1)
+light_energy = 2.3
+light_angular_distance = 0.65
+shadow_enabled = true
+shadow_bias = 0.035
+shadow_normal_bias = 0.65
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 110.0
+
+[node name="Neighborhood" parent="." unique_id=1686790524 instance=ExtResource("2")]
+
+[node name="SetDressing" parent="." unique_id=506625350 instance=ExtResource("3")]
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1042119259]
+transform = Transform3D(0.8637476, 0.041553803, 0.50220853, 0, 0.99659437, -0.08246034, -0.5039247, 0.07122492, 0.860806, 7, -0.7, 12)
+fov = 57.0
+far = 1500.0

@@ -1,0 +1,7 @@
+[configuration]
+entry_symbol = "t6_runtime_init"
+compatibility_minimum = "4.3"
+
+[libraries]
+windows.debug.x86_64 = "res://addons/t6_runtime/bin/t6.7046b76669fb118d.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "res://addons/t6_runtime/bin/t6.2303c4c374545524.windows.template_release.x86_64.dll"

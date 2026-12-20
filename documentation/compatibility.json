@@ -1,0 +1,3160 @@
+{
+  "profile": "T6 PC source subset",
+  "assault_rifle_attachments": "Game feature in GDScript (sunset/attachments.gd). No GSC API changes.",
+  "smg_attachments": "Game feature in GDScript (sunset/attachments.gd, sunset/akimbo_hand.gd). No GSC API changes.",
+  "shotgun_attachments": "Game feature in GDScript (sunset/attachments.gd, sunset/akimbo_hand.gd). No GSC API changes.",
+  "lmg_attachments": "Game feature in GDScript (sunset/attachments.gd). No GSC API changes.",
+  "sniper_attachments": "Game feature in GDScript (sunset/attachments.gd). No GSC API changes.",
+  "handgun_attachments": "Game feature in GDScript (sunset/attachments.gd, sunset/walk.gd). No GSC API changes.",
+  "machine_pistol_attachments": "Game feature in GDScript (sunset/attachments.gd, sunset/attachment_play.gd). No GSC API changes.",
+  "camouflages": "Game feature in GDScript (sunset/camo.gd, sunset/camo.gdshader, sunset/loadout.gd). No GSC API changes.",
+  "perks": "Game feature in GDScript (sunset/perk_play.gd, sunset/loadout.gd). Values follow the stock scripts where those name one. No GSC API changes.",
+  "bot_knife_swing": "Game feature in GDScript (sunset/walk.gd, sunset/online_play.gd). The GSC bots still only raise their melee field. No GSC API changes.",
+  "progression": "Game feature in GDScript (sunset/progress.gd, sunset/progress_play.gd, sunset/rank_badge.gd, sunset/bot_gear.gd). Grenade timing changed in gsc/sunset/bo2_bots.gsc. No GSC API changes.",
+  "find_game_modes": "Game feature in GDScript (sunset/mode_select.gd, sunset/find_game.gd, sunset/lobby_relay.gd, sunset/online_round.gd). set_dom_flag added to gsc/sunset/bo2_modes.gsc. No GSC API changes.",
+  "weapon_pickups": "Game feature in GDScript (sunset/weapon_drops.gd). No GSC API changes.",
+  "windows_display": "SunsetMonitor GDextension host methods rates, apply_rate and restore_rate for exclusive fullscreen, plus video_headroom for the replay buffer. No GSC API changes.",
+  "behavior_verified_against_reference_vm": false,
+  "fixtures": {
+    "active_threads": 0,
+    "compiled": 2,
+    "diagnostics": [],
+    "directory": "res://gsc/custom",
+    "discovered": 2,
+    "linked": 2,
+    "outcomes": [],
+    "scripts": {
+      "library/math": {
+        "functions": [
+          "triangular"
+        ],
+        "imports": [],
+        "linked": true
+      },
+      "main": {
+        "functions": [
+          "await_bonus",
+          "award_bonus",
+          "main",
+          "mark_target"
+        ],
+        "imports": [
+          "library/math"
+        ],
+        "linked": true
+      }
+    }
+  },
+  "bot_arena": {
+    "active_threads": 0,
+    "compiled": 2,
+    "diagnostics": [],
+    "directory": "res://gsc/arena",
+    "discovered": 2,
+    "linked": 2,
+    "outcomes": [],
+    "scripts": {
+      "brain": {
+        "functions": [
+          "choose_patrol",
+          "init",
+          "think"
+        ],
+        "imports": [],
+        "linked": true
+      },
+      "combat": {
+        "functions": [
+          "combat_think",
+          "rand_range",
+          "setup"
+        ],
+        "imports": [],
+        "linked": true
+      }
+    }
+  },
+  "bot_warfare": {
+    "active_threads": 0,
+    "compiled": 2,
+    "diagnostics": [
+      {
+        "line": 0,
+        "message": "Missing include maps/mp/gametypes/_globallogic_utils",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": []
+      },
+      {
+        "line": 0,
+        "message": "Missing include maps/mp/_utility",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": []
+      },
+      {
+        "line": 0,
+        "message": "Missing include common_scripts/utility",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": []
+      },
+      {
+        "line": 945,
+        "message": "Unresolved function or unsupported native addtestclient",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::add_bot"
+        ]
+      },
+      {
+        "line": 918,
+        "message": "Unresolved function or unsupported native getentitynumber",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::addbots_loop"
+        ]
+      },
+      {
+        "line": 918,
+        "message": "Unresolved function or unsupported native kick",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::addbots_loop"
+        ]
+      },
+      {
+        "line": 2433,
+        "message": "Missing script function maps/mp/bots/_bot::bot_get_closest_enemy",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2437,
+        "message": "Unresolved function or unsupported native getvisiblenode",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2445,
+        "message": "Missing script function maps/mp/bots/_bot::bot_get_enemies",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2449,
+        "message": "Unresolved function or unsupported native random",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2454,
+        "message": "Unresolved function or unsupported native getvisiblenode",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2463,
+        "message": "Unresolved function or unsupported native getvisiblenode",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2470,
+        "message": "Unresolved function or unsupported native getplayerangles",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2470,
+        "message": "Unresolved function or unsupported native anglestoforward",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2471,
+        "message": "Unresolved function or unsupported native geteye",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_get_look_at"
+        ]
+      },
+      {
+        "line": 2227,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2229,
+        "message": "Missing script function maps/mp/gametypes/_gameobjects::isobjectawayfromhome",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2231,
+        "message": "Missing script function maps/mp/bots/_bot::bot_friend_goal_in_radius",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2233,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2239,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2245,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2248,
+        "message": "Unresolved function or unsupported native is_true",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2250,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2256,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2258,
+        "message": "Unresolved function or unsupported native pressusebutton",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2261,
+        "message": "Unresolved function or unsupported native is_true",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2266,
+        "message": "Unresolved function or unsupported native pressusebutton",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2267,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2269,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2270,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2288,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2292,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2300,
+        "message": "Unresolved function or unsupported native isplayer",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2316,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2320,
+        "message": "Unresolved function or unsupported native getnodesinradiussorted",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2322,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2324,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_attacker"
+        ]
+      },
+      {
+        "line": 2340,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2342,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2349,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2354,
+        "message": "Unresolved function or unsupported native atgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2358,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2364,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2366,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2371,
+        "message": "Unresolved function or unsupported native clearlookat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2372,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2377,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2383,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2388,
+        "message": "Unresolved function or unsupported native getvisiblenodes",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2395,
+        "message": "Unresolved function or unsupported native canclaimnode",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2395,
+        "message": "Missing script function maps/mp/bots/_bot::bot_friend_goal_in_radius",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2403,
+        "message": "Unresolved function or unsupported native is_true",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2428,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender"
+        ]
+      },
+      {
+        "line": 2479,
+        "message": "Missing script function maps/mp/bots/_bot::bot_friend_goal_in_radius",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2484,
+        "message": "Unresolved function or unsupported native clearlookat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2485,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2489,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2491,
+        "message": "Unresolved function or unsupported native pressusebutton",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2494,
+        "message": "Unresolved function or unsupported native is_true",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2499,
+        "message": "Unresolved function or unsupported native pressusebutton",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2500,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2502,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2503,
+        "message": "Unresolved function or unsupported native setstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2507,
+        "message": "Unresolved function or unsupported native distance2dsquared",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2509,
+        "message": "Unresolved function or unsupported native addgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2517,
+        "message": "Unresolved function or unsupported native cointoss",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2519,
+        "message": "Unresolved function or unsupported native clearlookat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2520,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2527,
+        "message": "Unresolved function or unsupported native hasgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2529,
+        "message": "Unresolved function or unsupported native getgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2534,
+        "message": "Unresolved function or unsupported native clearlookat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2535,
+        "message": "Unresolved function or unsupported native cancelgoal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2550,
+        "message": "Unresolved function or unsupported native lookat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2560,
+        "message": "Missing script function maps/mp/bots/_bot_combat::bot_combat_throw_proximity",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_defender_think"
+        ]
+      },
+      {
+        "line": 2654,
+        "message": "Unresolved function or unsupported native bot_get_enemies",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_grenade"
+        ]
+      },
+      {
+        "line": 2667,
+        "message": "Missing script function maps/mp/bots/_bot_combat::bot_combat_throw_lethal",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_grenade"
+        ]
+      },
+      {
+        "line": 2669,
+        "message": "Missing script function maps/mp/bots/_bot_combat::bot_combat_throw_tactical",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_grenade"
+        ]
+      },
+      {
+        "line": 2189,
+        "message": "Unresolved function or unsupported native getnodesinradiussorted",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_think"
+        ]
+      },
+      {
+        "line": 2216,
+        "message": "Unresolved function or unsupported native random",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_sd_think"
+        ]
+      },
+      {
+        "line": 632,
+        "message": "Missing script function maps/mp/bots/_bot::bot_get_difficulty",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_set_difficulty"
+        ]
+      },
+      {
+        "line": 412,
+        "message": "Unresolved function or unsupported native getcurrentweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_should_hip_fire_replaced"
+        ]
+      },
+      {
+        "line": 413,
+        "message": "Unresolved function or unsupported native weaponclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_should_hip_fire_replaced"
+        ]
+      },
+      {
+        "line": 1133,
+        "message": "Unresolved function or unsupported native isremotecontrolling",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 1138,
+        "message": "Missing script function maps/mp/bots/_bot_combat::bot_has_enemy",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 1147,
+        "message": "Unresolved function or unsupported native getammocount",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 1151,
+        "message": "Unresolved function or unsupported native getammocount",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 1161,
+        "message": "Unresolved function or unsupported native getcurrentweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 1171,
+        "message": "Unresolved function or unsupported native switchtoweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::bot_watch_think_mw2"
+        ]
+      },
+      {
+        "line": 2164,
+        "message": "Unresolved function or unsupported native tolower",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::checkthebots"
+        ]
+      },
+      {
+        "line": 2164,
+        "message": "Unresolved function or unsupported native issubstr",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::checkthebots"
+        ]
+      },
+      {
+        "line": 1439,
+        "message": "Missing script function maps/mp/bots/_bot::bot_build_classes",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::chooserandomclass"
+        ]
+      },
+      {
+        "line": 1409,
+        "message": "Missing script function maps/mp/gametypes/_globallogic_utils::isvalidclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::classwatch"
+        ]
+      },
+      {
+        "line": 1416,
+        "message": "Missing script function maps/mp/gametypes/_globallogic_utils::isvalidclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::classwatch"
+        ]
+      },
+      {
+        "line": 980,
+        "message": "Unresolved function or unsupported native istestclient",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::connected"
+        ]
+      },
+      {
+        "line": 1509,
+        "message": "Missing script function maps/mp/gametypes/_rank::getrankinfominxp",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1513,
+        "message": "Missing script function maps/mp/gametypes/_rank::getrankinfominxp",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1526,
+        "message": "Unresolved function or unsupported native botsetdefaultclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1527,
+        "message": "Unresolved function or unsupported native botsetdefaultclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1528,
+        "message": "Unresolved function or unsupported native botsetdefaultclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1529,
+        "message": "Unresolved function or unsupported native botsetdefaultclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1530,
+        "message": "Unresolved function or unsupported native botsetdefaultclass",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1532,
+        "message": "Missing script function maps/mp/bots/_bot_loadout::bot_construct_loadout",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::docustomrank"
+        ]
+      },
+      {
+        "line": 1858,
+        "message": "Unresolved function or unsupported native istestclient",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 1871,
+        "message": "Unresolved function or unsupported native getguid",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 1874,
+        "message": "Unresolved function or unsupported native getguid",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 1884,
+        "message": "Unresolved function or unsupported native strtok",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 1888,
+        "message": "Unresolved function or unsupported native getguid",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 1895,
+        "message": "Unresolved function or unsupported native ishost",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dohostcheck"
+        ]
+      },
+      {
+        "line": 2333,
+        "message": "Unresolved function or unsupported native iprintln",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::dothecheck_"
+        ]
+      },
+      {
+        "line": 1667,
+        "message": "Unresolved function or unsupported native anglestoforward",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::getconedot"
+        ]
+      },
+      {
+        "line": 1098,
+        "message": "Unresolved function or unsupported native getweaponslist",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::getvalidtube"
+        ]
+      },
+      {
+        "line": 1104,
+        "message": "Unresolved function or unsupported native getammocount",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::getvalidtube"
+        ]
+      },
+      {
+        "line": 1109,
+        "message": "Unresolved function or unsupported native isstrstart",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::getvalidtube"
+        ]
+      },
+      {
+        "line": 467,
+        "message": "Unresolved function or unsupported native getentitynumber",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::handlebots"
+        ]
+      },
+      {
+        "line": 467,
+        "message": "Unresolved function or unsupported native kick",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::handlebots"
+        ]
+      },
+      {
+        "line": 2130,
+        "message": "Unresolved function or unsupported native isplayer",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::is_bot"
+        ]
+      },
+      {
+        "line": 2150,
+        "message": "Unresolved function or unsupported native istestclient",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::is_bot"
+        ]
+      },
+      {
+        "line": 1075,
+        "message": "Unresolved function or unsupported native getcurrentweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::onbotspawned"
+        ]
+      },
+      {
+        "line": 2577,
+        "message": "Unresolved function or unsupported native anglestoforward",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::sd_get_bomb_goal"
+        ]
+      },
+      {
+        "line": 2581,
+        "message": "Unresolved function or unsupported native anglestoright",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::sd_get_bomb_goal"
+        ]
+      },
+      {
+        "line": 2585,
+        "message": "Unresolved function or unsupported native array_randomize",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::sd_get_bomb_goal"
+        ]
+      },
+      {
+        "line": 2589,
+        "message": "Unresolved function or unsupported native findpath",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::sd_get_bomb_goal"
+        ]
+      },
+      {
+        "line": 2600,
+        "message": "Missing script function maps/mp/gametypes/_globallogic_utils::gettimeremaining",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::sd_get_time_frac"
+        ]
+      },
+      {
+        "line": 1357,
+        "message": "Missing script function maps/mp/gametypes/_rank::getrankforxp",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::setcustomranks"
+        ]
+      },
+      {
+        "line": 1359,
+        "message": "Unresolved function or unsupported native setrank",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::setcustomranks"
+        ]
+      },
+      {
+        "line": 1361,
+        "message": "Missing script function maps/mp/gametypes/_rank::syncxpstat",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::setcustomranks"
+        ]
+      },
+      {
+        "line": 397,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_array_return_fix"
+        ]
+      },
+      {
+        "line": 315,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 320,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 325,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 330,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 335,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 340,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 345,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_any_return_fix"
+        ]
+      },
+      {
+        "line": 196,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_ents_fix"
+        ]
+      },
+      {
+        "line": 203,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_ents_fix"
+        ]
+      },
+      {
+        "line": 210,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_ents_fix"
+        ]
+      },
+      {
+        "line": 217,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_ents_fix"
+        ]
+      },
+      {
+        "line": 253,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_fix"
+        ]
+      },
+      {
+        "line": 259,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_fix"
+        ]
+      },
+      {
+        "line": 265,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_fix"
+        ]
+      },
+      {
+        "line": 271,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_fix"
+        ]
+      },
+      {
+        "line": 277,
+        "message": "Unresolved function or unsupported native waittill_string",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::waittill_multiple_fix"
+        ]
+      },
+      {
+        "line": 1185,
+        "message": "Missing script function maps/mp/bots/_bot_combat::threat_is_player",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1185,
+        "message": "Missing script function maps/mp/bots/_bot_combat::threat_is_dog",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1185,
+        "message": "Unresolved function or unsupported native isremotecontrolling",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1185,
+        "message": "Unresolved function or unsupported native hasweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1196,
+        "message": "Unresolved function or unsupported native isonground",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1196,
+        "message": "Unresolved function or unsupported native getstance",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1196,
+        "message": "Unresolved function or unsupported native getplayerangles",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1198,
+        "message": "Unresolved function or unsupported native getentitynumber",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1205,
+        "message": "Unresolved function or unsupported native isalive",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1207,
+        "message": "Unresolved function or unsupported native gettagorigin",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1207,
+        "message": "Unresolved function or unsupported native geteye",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1207,
+        "message": "Unresolved function or unsupported native vectortoangles",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1207,
+        "message": "Unresolved function or unsupported native setplayerangles",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_melee_override"
+        ]
+      },
+      {
+        "line": 1246,
+        "message": "Missing script function maps/mp/bots/_bot::bot_get_difficulty",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 1271,
+        "message": "Missing script function maps/mp/bots/_bot_combat::threat_is_player",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 1271,
+        "message": "Unresolved function or unsupported native isremotecontrolling",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 1279,
+        "message": "Unresolved function or unsupported native getcurrentweapon",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 1283,
+        "message": "Unresolved function or unsupported native getweaponammoclip",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 1292,
+        "message": "Unresolved function or unsupported native getplayerangles",
+        "path": "mp/bots",
+        "phase": "link",
+        "stack": [
+          "mp/bots::watch_for_override_stuff"
+        ]
+      },
+      {
+        "line": 42,
+        "message": "Unresolved function or unsupported native botaimoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botaimoverride"
+        ]
+      },
+      {
+        "line": 27,
+        "message": "Unresolved function or unsupported native botbuttonoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botbuttonoverride"
+        ]
+      },
+      {
+        "line": 32,
+        "message": "Unresolved function or unsupported native botclearoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botclearoverride"
+        ]
+      },
+      {
+        "line": 47,
+        "message": "Unresolved function or unsupported native botmeleeparamsoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botmeleeparamsoverride"
+        ]
+      },
+      {
+        "line": 22,
+        "message": "Unresolved function or unsupported native botmovementoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botmovementoverride"
+        ]
+      },
+      {
+        "line": 37,
+        "message": "Unresolved function or unsupported native botweaponoverride",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_botweaponoverride"
+        ]
+      },
+      {
+        "line": 62,
+        "message": "Unresolved function or unsupported native disabledetouronce",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_disabledetouronce"
+        ]
+      },
+      {
+        "line": 52,
+        "message": "Unresolved function or unsupported native getfunction",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_getfunction"
+        ]
+      },
+      {
+        "line": 57,
+        "message": "Unresolved function or unsupported native replacefunc",
+        "path": "mp/bots_adapter_pt6",
+        "phase": "link",
+        "stack": [
+          "mp/bots_adapter_pt6::do_replacefunc"
+        ]
+      }
+    ],
+    "directory": "res://third_party/t6_bot_warfare/scripts",
+    "discovered": 2,
+    "linked": 0,
+    "outcomes": [],
+    "scripts": {
+      "mp/bots": {
+        "functions": [
+          "_timeout_fix",
+          "add_bot",
+          "addbots",
+          "addbots_loop",
+          "added",
+          "allowclasschoice",
+          "allowteamchoice",
+          "bot_get_look_at",
+          "bot_get_prestige",
+          "bot_need_to_defuse",
+          "bot_sd_attacker",
+          "bot_sd_defender",
+          "bot_sd_defender_think",
+          "bot_sd_grenade",
+          "bot_sd_think",
+          "bot_set_difficulty",
+          "bot_should_hip_fire_replaced",
+          "bot_wait_for_host",
+          "bot_watch_think_mw2",
+          "botbuiltinbotaimoverride",
+          "botbuiltinbotbuttonoverride",
+          "botbuiltinbotclearoverride",
+          "botbuiltinbotmeleeparamsoverride",
+          "botbuiltinbotmovementoverride",
+          "botbuiltinbotweaponoverride",
+          "botbuiltindisabledetouronce",
+          "botbuiltingetfunction",
+          "botbuiltinprintconsole",
+          "botbuiltinreplacefunc",
+          "botnotifybotevent",
+          "botnotifybotevent_",
+          "checkthebots",
+          "chooserandomclass",
+          "classwatch",
+          "connected",
+          "diffbots",
+          "docustomrank",
+          "doextracheck",
+          "dohostcheck",
+          "dothecheck_",
+          "fixgamemodes",
+          "getbotarray",
+          "getbottokick",
+          "getconedot",
+          "getgoodmapamount",
+          "gethostplayer",
+          "getvalidtube",
+          "handlebots",
+          "init",
+          "is_bot",
+          "is_host",
+          "keycodetostring",
+          "main",
+          "onbotspawned",
+          "onplayerconnect",
+          "pickrandom",
+          "sd_get_bomb_goal",
+          "sd_get_closest_bomb",
+          "sd_get_planted_zone",
+          "sd_get_time_frac",
+          "setcustomranks",
+          "setranks",
+          "teambots",
+          "teambots_loop",
+          "teamwatch",
+          "wait_for_builtins",
+          "waittill_any_array_return_fix",
+          "waittill_any_array_return_fix_hack",
+          "waittill_any_return_fix",
+          "waittill_any_return_fix_hack",
+          "waittill_multiple_ents_fix",
+          "waittill_multiple_ents_fix_hack",
+          "waittill_multiple_fix",
+          "waittill_multiple_fix_hack",
+          "watch_for_melee_override",
+          "watch_for_override_stuff",
+          "watchbotdebugevent"
+        ],
+        "imports": [
+          "maps/mp/gametypes/_globallogic_utils",
+          "maps/mp/_utility",
+          "common_scripts/utility"
+        ],
+        "linked": false
+      },
+      "mp/bots_adapter_pt6": {
+        "functions": [
+          "do_botaimoverride",
+          "do_botbuttonoverride",
+          "do_botclearoverride",
+          "do_botmeleeparamsoverride",
+          "do_botmovementoverride",
+          "do_botweaponoverride",
+          "do_disabledetouronce",
+          "do_getfunction",
+          "do_printconsole",
+          "do_replacefunc",
+          "main"
+        ],
+        "imports": [],
+        "linked": false
+      }
+    }
+  },
+  "natives": {
+    "abs": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number"
+      ],
+      "returns": "same numeric type",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: language",
+      "known_difference": null
+    },
+    "assert": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "condition"
+      ],
+      "returns": "undefined or script error",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "ceil": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number"
+      ],
+      "returns": "rounded float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": null
+    },
+    "distance": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "vector"
+      ],
+      "returns": "distance as float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": null
+    },
+    "distance2d": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "vector"
+      ],
+      "returns": "distance in the T6 X/Y plane",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "distance2dsquared": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "vector"
+      ],
+      "returns": "squared distance in the T6 X/Y plane",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "anglestoforward": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "forward unit vector from pitch/yaw/roll degrees",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "anglestoright": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "right unit vector from pitch/yaw/roll degrees",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "anglestoup": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "up unit vector from pitch/yaw/roll degrees",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "vectortoangles": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "pitch/yaw/roll angles in degrees",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "length": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "vector magnitude",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "lengthsquared": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "squared vector magnitude",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "length2d": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "2D X/Y vector magnitude",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "randomfloat": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number"
+      ],
+      "returns": "float in [0, max)",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "randomfloatrange": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number",
+        "number"
+      ],
+      "returns": "float in [min, max)",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "min": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number",
+        "number"
+      ],
+      "returns": "minimum of two numbers",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "max": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number",
+        "number"
+      ],
+      "returns": "maximum of two numbers",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "int": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "32-bit integer",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "float": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "floating-point number",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "tolower": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "string"
+      ],
+      "returns": "lowercase string",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "isint": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "1 if integer else 0",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "isfloat": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "1 if float else 0",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "isvec": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "1 if vector else 0",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: bo2_natives",
+      "known_difference": null
+    },
+    "distancesquared": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "vector"
+      ],
+      "returns": "squared distance as float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "floor": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "number"
+      ],
+      "returns": "rounded float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": null
+    },
+    "gettime": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [],
+      "returns": "host simulation milliseconds as integer",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": "Follows Godot host ticks, without reference-engine tick quantization."
+    },
+    "getdvar": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "name"
+      ],
+      "returns": "stored string or empty string",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": "Reads a VM-local setting."
+    },
+    "getdvarfloat": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "name"
+      ],
+      "returns": "stored number as a float or zero",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": "Reads a VM-local setting."
+    },
+    "getdvarint": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "name"
+      ],
+      "returns": "stored number truncated to an integer or zero",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": "Reads a VM-local setting."
+    },
+    "isarray": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "0 or 1",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: language",
+      "known_difference": null
+    },
+    "isdefined": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "0 or 1",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: language, events",
+      "known_difference": null
+    },
+    "isinarray": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "array",
+        "value"
+      ],
+      "returns": "0 or 1",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "isstring": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "value"
+      ],
+      "returns": "0 or 1",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "println": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "values..."
+      ],
+      "returns": "undefined",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: language",
+      "known_difference": "Uses Godot output or the host callback."
+    },
+    "randomint": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "positive integer upper bound, exclusive"
+      ],
+      "returns": "nonnegative integer",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": "The VM uses a local Mersenne Twister stream."
+    },
+    "randomintrange": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "minimum, inclusive",
+        "maximum, exclusive"
+      ],
+      "returns": "random integer in range",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": "The VM uses a local Mersenne Twister stream."
+    },
+    "setdvar": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "name",
+        "string or number"
+      ],
+      "returns": "undefined",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support, Training Range settings",
+      "known_difference": "Updates VM-local settings only. Engine flags and replication are outside this implementation."
+    },
+    "spawnstruct": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [],
+      "returns": "dynamic struct",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    },
+    "sqrt": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "nonnegative number"
+      ],
+      "returns": "square root as float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: language",
+      "known_difference": null
+    },
+    "vectordot": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "vector"
+      ],
+      "returns": "dot product as float",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": null
+    },
+    "vectornormalize": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector"
+      ],
+      "returns": "unit vector or zero",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: core_natives",
+      "known_difference": null
+    },
+    "vectorscale": {
+      "status": "Tested",
+      "identifier": null,
+      "parameters": [
+        "vector",
+        "scalar"
+      ],
+      "returns": "scaled vector",
+      "references": [
+        "https://github.com/jcsalinas20/GSC-Studio-BO2-Documentation/blob/main/Native%20Functions.cpp"
+      ],
+      "implementation": "native/runtime.cpp",
+      "test": "tests/native.cpp: mod_support",
+      "known_difference": null
+    }
+  },
+  "bot_external_call_candidates": [
+    "add_bot",
+    "addbots",
+    "addbots_loop",
+    "added",
+    "addgoal",
+    "addtestclient",
+    "allowclasschoice",
+    "allowteamchoice",
+    "anglestoforward",
+    "anglestoright",
+    "array_randomize",
+    "atgoal",
+    "bot_build_classes",
+    "bot_combat_throw_lethal",
+    "bot_combat_throw_proximity",
+    "bot_combat_throw_tactical",
+    "bot_construct_loadout",
+    "bot_friend_goal_in_radius",
+    "bot_get_closest_enemy",
+    "bot_get_difficulty",
+    "bot_get_enemies",
+    "bot_get_look_at",
+    "bot_get_prestige",
+    "bot_has_enemy",
+    "bot_need_to_defuse",
+    "bot_sd_attacker",
+    "bot_sd_grenade",
+    "bot_sd_think",
+    "bot_should_hip_fire_replaced",
+    "bot_wait_for_host",
+    "bot_watch_think_mw2",
+    "botaimoverride",
+    "botbuttonoverride",
+    "botclearoverride",
+    "botmeleeparamsoverride",
+    "botmovementoverride",
+    "botsetdefaultclass",
+    "botweaponoverride",
+    "cancelgoal",
+    "canclaimnode",
+    "checkthebots",
+    "chooserandomclass",
+    "classwatch",
+    "clearlookat",
+    "cointoss",
+    "connected",
+    "diffbots",
+    "disabledetouronce",
+    "distance2dsquared",
+    "docustomrank",
+    "doextracheck",
+    "dohostcheck",
+    "dothecheck_",
+    "endon",
+    "findpath",
+    "fixgamemodes",
+    "getammocount",
+    "getbotarray",
+    "getbottokick",
+    "getcurrentweapon",
+    "getentitynumber",
+    "geteye",
+    "getfunction",
+    "getgoal",
+    "getgoodmapamount",
+    "getguid",
+    "gethostplayer",
+    "getnodesinradiussorted",
+    "getplayerangles",
+    "getrankforxp",
+    "getrankinfominxp",
+    "getstance",
+    "gettagorigin",
+    "gettimeremaining",
+    "getvalidtube",
+    "getvisiblenode",
+    "getvisiblenodes",
+    "getweaponammoclip",
+    "getweaponslist",
+    "handlebots",
+    "hasgoal",
+    "hasweapon",
+    "init",
+    "iprintln",
+    "is_bot",
+    "is_host",
+    "is_true",
+    "isalive",
+    "ishost",
+    "isobjectawayfromhome",
+    "isonground",
+    "isplayer",
+    "isremotecontrolling",
+    "isstrstart",
+    "issubstr",
+    "istestclient",
+    "isvalidclass",
+    "kick",
+    "lookat",
+    "main",
+    "notify",
+    "onbotspawned",
+    "onplayerconnect",
+    "pressusebutton",
+    "random",
+    "replacefunc",
+    "sd_get_closest_bomb",
+    "sd_get_planted_zone",
+    "sd_get_time_frac",
+    "setcustomranks",
+    "setplayerangles",
+    "setrank",
+    "setranks",
+    "setstance",
+    "strtok",
+    "switchtoweapon",
+    "syncxpstat",
+    "teambots",
+    "teambots_loop",
+    "teamwatch",
+    "threat_is_dog",
+    "threat_is_player",
+    "tolower",
+    "vectortoangles",
+    "wait_for_builtins",
+    "waittill",
+    "waittill_string",
+    "watch_for_melee_override",
+    "watch_for_override_stuff",
+    "watchbotdebugevent",
+    "weaponclass"
+  ],
+  "candidate_status": "Unclassified lexical references; actual native calls require linkable source.",
+  "language": {
+    "integers, floats, strings, undefined and vectors": {
+      "status": "Tested",
+      "test": "language, core_natives"
+    },
+    "integer and associative array keys": {
+      "status": "Tested",
+      "test": "language"
+    },
+    "array aliasing and cyclic collection": {
+      "status": "Tested",
+      "test": "language"
+    },
+    "struct fields and mixed array/struct cycles": {
+      "status": "Tested",
+      "test": "mod_support"
+    },
+    "VM-local dvars": {
+      "status": "Tested",
+      "test": "mod_support, Training Range settings"
+    },
+    "foreach with value and key bindings": {
+      "status": "Tested",
+      "test": "iteration, arena patrol recovery"
+    },
+    "entity fields, self, level and game": {
+      "status": "Tested",
+      "test": "language, Godot integration"
+    },
+    "arithmetic, bitwise and short-circuit logical operators": {
+      "status": "Tested",
+      "test": "language"
+    },
+    "conditional expressions and release developer blocks": {
+      "status": "Tested",
+      "test": "mod_support"
+    },
+    "if, else, while, for, break, continue and return": {
+      "status": "Tested",
+      "test": "language"
+    },
+    "switch, fallthrough and nested control transfer": {
+      "status": "Tested",
+      "test": "selections"
+    },
+    "functions, includes and qualified calls": {
+      "status": "Tested",
+      "test": "language, diagnostics, Godot integration"
+    },
+    "local, qualified and entity-bound function pointers": {
+      "status": "Tested",
+      "test": "language"
+    },
+    "script method calls in expressions": {
+      "status": "Tested",
+      "test": "language, arena patrol recovery"
+    },
+    "thread, wait, waittill, notify and endon": {
+      "status": "Tested",
+      "test": "events, Godot integration"
+    },
+    "entity destruction and execution limits": {
+      "status": "Tested",
+      "test": "events, limits, Godot integration"
+    },
+    "animation references": {
+      "status": "Unimplemented"
+    },
+    "localized strings": {
+      "status": "Unimplemented"
+    },
+    "T6 PC bytecode execution": {
+      "status": "Unimplemented"
+    }
+  },
+  "t6_object_opcodes": {
+    "0x00": {
+      "name": "OP_End",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x01": {
+      "name": "OP_Return",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x02": {
+      "name": "OP_GetUndefined",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x03": {
+      "name": "OP_GetZero",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x04": {
+      "name": "OP_GetByte",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x05": {
+      "name": "OP_GetNegByte",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x06": {
+      "name": "OP_GetUnsignedShort",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x07": {
+      "name": "OP_GetNegUnsignedShort",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x08": {
+      "name": "OP_GetInteger",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x09": {
+      "name": "OP_GetFloat",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0A": {
+      "name": "OP_GetString",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0B": {
+      "name": "OP_GetIString",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0C": {
+      "name": "OP_GetVector",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0D": {
+      "name": "OP_GetLevelObject",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0E": {
+      "name": "OP_GetAnimObject",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x0F": {
+      "name": "OP_GetSelf",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x10": {
+      "name": "OP_GetLevel",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x11": {
+      "name": "OP_GetGame",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x12": {
+      "name": "OP_GetAnim",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x13": {
+      "name": "OP_GetAnimation",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x14": {
+      "name": "OP_GetGameRef",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x15": {
+      "name": "OP_GetFunction",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x16": {
+      "name": "OP_CreateLocalVariable",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x17": {
+      "name": "OP_SafeCreateLocalVariables",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x18": {
+      "name": "OP_RemoveLocalVariables",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x19": {
+      "name": "OP_EvalLocalVariableCached",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1A": {
+      "name": "OP_EvalArray",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1B": {
+      "name": "OP_EvalLocalArrayRefCached",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1C": {
+      "name": "OP_EvalArrayRef",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1D": {
+      "name": "OP_ClearArray",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1E": {
+      "name": "OP_EmptyArray",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x1F": {
+      "name": "OP_GetSelfObject",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x20": {
+      "name": "OP_EvalFieldVariable",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x21": {
+      "name": "OP_EvalFieldVariableRef",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x22": {
+      "name": "OP_ClearFieldVariable",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x23": {
+      "name": "OP_SafeSetVariableFieldCached",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x24": {
+      "name": "OP_SafeSetWaittillVariableFieldCached",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x25": {
+      "name": "OP_ClearParams",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x26": {
+      "name": "OP_CheckClearParams",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x27": {
+      "name": "OP_EvalLocalVariableRefCached",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x28": {
+      "name": "OP_SetVariableField",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x29": {
+      "name": "OP_CallBuiltin",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2A": {
+      "name": "OP_CallBuiltinMethod",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2B": {
+      "name": "OP_Wait",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2C": {
+      "name": "OP_WaitTillFrameEnd",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2D": {
+      "name": "OP_PreScriptCall",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2E": {
+      "name": "OP_ScriptFunctionCall",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x2F": {
+      "name": "OP_ScriptFunctionCallPointer",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x30": {
+      "name": "OP_ScriptMethodCall",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x31": {
+      "name": "OP_ScriptMethodCallPointer",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x32": {
+      "name": "OP_ScriptThreadCall",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x33": {
+      "name": "OP_ScriptThreadCallPointer",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x34": {
+      "name": "OP_ScriptMethodThreadCall",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x35": {
+      "name": "OP_ScriptMethodThreadCallPointer",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x36": {
+      "name": "OP_DecTop",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x37": {
+      "name": "OP_CastFieldObject",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x38": {
+      "name": "OP_CastBool",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x39": {
+      "name": "OP_BoolNot",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3A": {
+      "name": "OP_BoolComplement",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3B": {
+      "name": "OP_JumpOnFalse",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3C": {
+      "name": "OP_JumpOnTrue",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3D": {
+      "name": "OP_JumpOnFalseExpr",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3E": {
+      "name": "OP_JumpOnTrueExpr",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x3F": {
+      "name": "OP_Jump",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x40": {
+      "name": "OP_JumpBack",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x41": {
+      "name": "OP_Inc",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x42": {
+      "name": "OP_Dec",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x43": {
+      "name": "OP_Bit_Or",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x44": {
+      "name": "OP_Bit_Xor",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x45": {
+      "name": "OP_Bit_And",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x46": {
+      "name": "OP_Equal",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x47": {
+      "name": "OP_NotEqual",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x48": {
+      "name": "OP_LessThan",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x49": {
+      "name": "OP_GreaterThan",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4A": {
+      "name": "OP_LessThanOrEqualTo",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4B": {
+      "name": "OP_GreaterThanOrEqualTo",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4C": {
+      "name": "OP_ShiftLeft",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4D": {
+      "name": "OP_ShiftRight",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4E": {
+      "name": "OP_Plus",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x4F": {
+      "name": "OP_Minus",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x50": {
+      "name": "OP_Multiply",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x51": {
+      "name": "OP_Divide",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x52": {
+      "name": "OP_Modulus",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x53": {
+      "name": "OP_SizeOf",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x54": {
+      "name": "OP_WaitTillMatch",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x55": {
+      "name": "OP_WaitTill",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x56": {
+      "name": "OP_Notify",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x57": {
+      "name": "OP_EndOn",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x58": {
+      "name": "OP_VoidCodePos",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x59": {
+      "name": "OP_Switch",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5A": {
+      "name": "OP_EndSwitch",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5B": {
+      "name": "OP_Vector",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5C": {
+      "name": "OP_GetHash",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5D": {
+      "name": "OP_RealWait",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5E": {
+      "name": "OP_VectorConstant",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x5F": {
+      "name": "OP_IsDefined",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x60": {
+      "name": "OP_VectorScale",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x61": {
+      "name": "OP_AnglesToUp",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x62": {
+      "name": "OP_AnglesToRight",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x63": {
+      "name": "OP_AnglesToForward",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x64": {
+      "name": "OP_AngleClamp180",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x65": {
+      "name": "OP_VectorToAngles",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x66": {
+      "name": "OP_Abs",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x67": {
+      "name": "OP_GetTime",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x68": {
+      "name": "OP_GetDvar",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x69": {
+      "name": "OP_GetDvarInt",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6A": {
+      "name": "OP_GetDvarFloat",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6B": {
+      "name": "OP_GetDvarVector",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6C": {
+      "name": "OP_GetDvarColorRed",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6D": {
+      "name": "OP_GetDvarColorGreen",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6E": {
+      "name": "OP_GetDvarColorBlue",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x6F": {
+      "name": "OP_GetDvarColorAlpha",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x70": {
+      "name": "OP_FirstArrayKey",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x71": {
+      "name": "OP_NextArrayKey",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x72": {
+      "name": "OP_ProfileStart",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x73": {
+      "name": "OP_ProfileStop",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x74": {
+      "name": "OP_SafeDecTop",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x75": {
+      "name": "OP_Nop",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x76": {
+      "name": "OP_Abort",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x77": {
+      "name": "OP_Object",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x78": {
+      "name": "OP_ThreadObject",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x79": {
+      "name": "OP_EvalLocalVariable",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x7A": {
+      "name": "OP_EvalLocalVariableRef",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x7B": {
+      "name": "OP_DevblockBegin",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    },
+    "0x7C": {
+      "name": "OP_DevblockEnd",
+      "status": "Unimplemented",
+      "reference": "https://github.com/xensik/gsc-tool/blob/bc3a9b827734f5cf5741eee4bce03a98427bca94/src/arc/engine/t6_code.cpp"
+    }
+  }
+}

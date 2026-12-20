@@ -1,0 +1,6 @@
+Bots can hit you while you lie down
+Killcams show everything the killer used: killstreaks, grenades and the knife
+No more freezes the first time you fire an RPG or pull out a killstreak
+Everybody gets their own start spot
+Find Game waits 45 seconds between matches
+Your classes stay the way you made them when you unlock a new gun

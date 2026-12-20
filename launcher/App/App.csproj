@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>RMWLauncher</AssemblyName>
+    <RootNamespace>Rmw</RootNamespace>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Product>RMW Launcher</Product>
+    <AssemblyTitle>RMW Launcher</AssemblyTitle>
+    <Company>RMW</Company>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateSupportedRuntime>true</GenerateSupportedRuntime>
+    <DefineConstants Condition="'$(Shots)'=='true'">$(DefineConstants);SHOTS</DefineConstants>
+    <ConfigFile Condition="'$(ConfigFile)'==''">..\config.txt</ConfigFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Core\*.cs" LinkBase="Core" />
+    <Resource Include="Assets\*.*" />
+    <EmbeddedResource Include="$(ConfigFile)" LogicalName="config.txt" />
+    <Reference Include="System.Net.Http" /><Reference Include="System.Web.Extensions" /><Reference Include="System.Security" /><Reference Include="System.Web" />
+  </ItemGroup>
+</Project>
