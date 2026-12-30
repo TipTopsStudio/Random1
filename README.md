@@ -1,3 +1,11 @@
+# MWR
+
+[![Watch the trailer](https://tiptopsstudio.github.io/Random1/watch.jpg)](https://tiptopsstudio.github.io/Random1/)
+
+**[Watch the trailer](https://tiptopsstudio.github.io/Random1/)** · **[Download the game](https://github.com/TipTopsStudio/Random1/releases/latest)**
+
+Trailer music: "Furious Freak" Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
+
 # Cod Mash Up · T6 Runtime
 
 Run the project or open the Windows export to play **Training Range**. Defeat two bots on a compact first-person map with a central wall and two side cover blocks. Recruit is the default. Use **WASD** to move, the mouse to aim and fire, **R** to reload, and **Esc** to pause and choose a difficulty. [Training Range guide](documentation/TRAINING_RANGE.md)
